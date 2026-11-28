@@ -182,6 +182,36 @@
       box-shadow: 0 0 16px rgba(0, 255, 0, 0.8);
     }
 
+    /* 先行プレイ（クローズドテスト）案内ボックス */
+    .tester-box {
+      border: 1px solid #00FF00;
+      border-radius: 8px;
+      padding: 20px;
+      background: rgba(0, 30, 0, 0.35);
+      box-shadow: 0 0 12px rgba(0, 255, 0, 0.15);
+    }
+    .tester-steps {
+      margin: 12px 0 16px;
+      padding: 12px 14px;
+      border: 1px dashed rgba(0, 255, 0, 0.35);
+      border-radius: 6px;
+      background: rgba(0, 0, 0, 0.5);
+      font-size: 12.5px;
+      color: #00cc33;
+      line-height: 1.8;
+    }
+    .tester-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .tester-note {
+      font-size: 11.5px;
+      color: #008800;
+      margin-top: 12px;
+    }
+
     /* 各セクション共通 */
     section {
       margin-top: 44px;
@@ -443,24 +473,48 @@
 
       <!-- ★リリース段階に応じて以下の表示・リンクを切り替えてください -->
       <div class="status-area">
-        <!-- 1. 現在（リリース前） -->
+        <!-- 1. 現在（先行プレイ・クローズドテスト実施中） -->
         <span class="badge-status">Google Play Release: Coming Soon</span>
 
-        <!-- 2. クローズドβ版リリース時（使う時はコメントアウトを解除） -->
+        <!-- 2. 本リリース時（使う時はコメントアウトを解除） -->
         <!--
-        <a class="store-btn" href="https://play.google.com/apps/testing/パッケージ名">
-          ▶ Closed Beta Access (クローズドβ版)
-        </a>
-        -->
-
-        <!-- 3. 本リリース時（使う時はコメントアウトを解除） -->
-        <!--
-        <a class="store-btn" href="https://play.google.com/store/apps/details?id=パッケージ名">
+        <a class="store-btn" href="https://play.google.com/store/apps/details?id=jp.bonsai.ghostsearchcamera">
           ▶ Get it on Google Play
         </a>
         -->
       </div>
     </header>
+
+    <!-- 先行プレイ（クローズドテスト）のご案内 -->
+    <section id="tester" aria-labelledby="heading-tester">
+      <h2 id="heading-tester">EARLY ACCESS / 先行プレイ（クローズドテスト）のご案内</h2>
+      <div class="tester-box">
+        <p class="text-ja">
+          現在『Ghost Search Camera（ゴーストサーチカメラ）』は、Google Play ストア公開に向けた先行プレイ（クローズドテスト）を実施しております。下記2ステップでどなたでも無料でご参加いただけます。
+        </p>
+        <p class="text-en" lang="en">
+          "Ghost Search Camera" is currently in Google Play Early Access (Closed Testing). Anyone can join for free in two simple steps below.
+        </p>
+        <div class="tester-steps">
+          <strong>1.</strong> まず「先行プレイ（クローズドテスト）に参加（Googleグループ）」からグループへ参加<br>
+          <strong>2.</strong> 下の「先行プレイ / クローズドテスト参加URL」または「Google Playで開く」からアプリを入手
+        </div>
+        <div class="tester-actions">
+          <a class="store-btn" href="https://groups.google.com/g/bonsaiproject2026/about" target="_blank" rel="noopener noreferrer">
+            ① 先行プレイ（クローズドテスト）に参加（Googleグループ） →
+          </a>
+          <a class="link-btn" href="https://play.google.com/apps/testing/jp.bonsai.ghostsearchcamera" target="_blank" rel="noopener noreferrer">
+            ② For Closed Testers (先行プレイ / クローズドテスト参加URL) →
+          </a>
+          <a class="link-btn" href="https://play.google.com/store/apps/details?id=jp.bonsai.ghostsearchcamera" target="_blank" rel="noopener noreferrer">
+            Google Playで開く →
+          </a>
+        </div>
+        <p class="tester-note">
+          ※Googleアカウントでログインして参加する簡単な仕組みです（無料・いつでも退会できます）。
+        </p>
+      </div>
+    </section>
 
     <!-- 最新情報（UPDATES）：今後のHP更新はここへの追記だけで完結します -->
     <section id="updates" aria-labelledby="heading-updates">
