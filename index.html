@@ -59,7 +59,7 @@
       "name": "BONSAI PROJECT",
       "alternateName": "盆栽企画",
       "url": "https://mizotan.github.io/bonsaiproject/",
-      "logo": "https://mizotan.github.io/ghostsearchcamera/rogo.png",
+      "logo": "https://mizotan.github.io/bonsaiproject/rogo.png",
       "email": "bonsai.project.2026@gmail.com"
     }
   }
@@ -73,7 +73,7 @@
     }
     html, body {
       background-color: #000000;
-      color: #008800; /* ベース文字色：ベクタースキャン風グリーン */
+      color: #00aa22; /* ベース文字色：ベクタースキャン風グリーン */
       font-family: "Courier New", Courier, "Segoe UI", "Hiragino Sans", "Noto Sans JP", monospace, sans-serif;
       line-height: 1.75;
       font-size: 14px;
@@ -206,10 +206,73 @@
       gap: 10px;
       margin-top: 14px;
     }
+    .tester-flow {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-top: 14px;
+    }
+    .tester-buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+      min-width: 0;
+    }
+    .btn-tester-sub {
+      color: #00cc33;
+      text-decoration: none;
+      border: 1px dashed rgba(0, 255, 0, 0.65);
+      padding: 8px 14px;
+      display: inline-block;
+      border-radius: 6px;
+      font-size: 12.5px;
+      background: rgba(0, 0, 0, 0.75);
+      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+    .btn-tester-sub:hover, .btn-tester-sub:active {
+      background: #002200;
+      color: #00FF00;
+      border-color: #00FF00;
+    }
+    .tester-qr {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      flex-shrink: 0;
+      gap: 4px;
+    }
+    .tester-qr img {
+      width: 104px;
+      height: 104px;
+      border-radius: 4px;
+      border: 1px solid rgba(0, 255, 0, 0.4);
+      background: #ffffff;
+      padding: 3px;
+    }
+    .tester-qr-label {
+      font-size: 10px;
+      color: #00aa22;
+    }
     .tester-note {
       font-size: 11.5px;
-      color: #008800;
+      color: #009922;
       margin-top: 12px;
+    }
+    @media (max-width: 540px) {
+      .tester-flow {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .btn-tester-sub,
+      .tester-buttons .store-btn {
+        width: 100%;
+        text-align: center;
+      }
+      .tester-qr {
+        margin-top: 4px;
+      }
     }
 
     /* 各セクション共通 */
@@ -227,12 +290,12 @@
     }
 
     .text-ja {
-      color: #00aa22;
+      color: #00cc33;
       font-size: 13.5px;
       margin-bottom: 8px;
     }
     .text-en {
-      color: #008800;
+      color: #009922;
       font-size: 12px;
       line-height: 1.55;
       margin-bottom: 14px;
@@ -420,33 +483,6 @@
       margin-top: 12px;
     }
 
-    /* 下部：多言語サブページリンク用スペース（囲みなし） */
-    .lang-space {
-      margin-top: 52px;
-      padding: 8px 0;
-      font-size: 12px;
-      color: #008800;
-      line-height: 1.9;
-    }
-    .lang-space-label {
-      color: #00aa22;
-      font-size: 11px;
-      letter-spacing: 0.08em;
-      margin-bottom: 6px;
-    }
-    .lang-links a {
-      color: #008800;
-      text-decoration: none;
-      margin-right: 12px;
-      display: inline-block;
-      transition: color 0.15s ease, text-shadow 0.15s ease;
-    }
-    .lang-links a:hover {
-      color: #00FF00;
-      text-decoration: underline;
-      text-shadow: 0 0 6px rgba(0, 255, 0, 0.5);
-    }
-
     /* フッター */
     footer {
       margin-top: 36px;
@@ -474,7 +510,7 @@
       <!-- ★リリース段階に応じて以下の表示・リンクを切り替えてください -->
       <div class="status-area">
         <!-- 1. 現在（先行プレイ・クローズドテスト実施中） -->
-        <span class="badge-status">Google Play Release: Coming Soon</span>
+        <span class="badge-status">先行テスト中（クローズドテスト）</span>
 
         <!-- 2. 本リリース時（使う時はコメントアウトを解除） -->
         <!--
@@ -496,22 +532,25 @@
           "Ghost Search Camera" is currently in Google Play Early Access (Closed Testing). Anyone can join for free in two simple steps below.
         </p>
         <div class="tester-steps">
-          <strong>1.</strong> まず「先行プレイ（クローズドテスト）に参加（Googleグループ）」からグループへ参加<br>
-          <strong>2.</strong> 下の「先行プレイ / クローズドテスト参加URL」または「Google Playで開く」からアプリを入手
+          <strong>1.</strong> 「① 先行プレイに登録（初回のみ / Googleグループへ登録）」からグループへ参加<br>
+          <strong>2.</strong> 「② 登録後DL」またはスマホ用QRコードからアプリを入手（※初回はリンク先の「テスターになる」をタップ）
         </div>
-        <div class="tester-actions">
-          <a class="store-btn" href="https://groups.google.com/g/bonsaiproject2026/about" target="_blank" rel="noopener noreferrer">
-            ① 先行プレイ（クローズドテスト）に参加（Googleグループ） →
-          </a>
-          <a class="link-btn" href="https://play.google.com/apps/testing/jp.bonsai.ghostsearchcamera" target="_blank" rel="noopener noreferrer">
-            ② For Closed Testers (先行プレイ / クローズドテスト参加URL) →
-          </a>
-          <a class="link-btn" href="https://play.google.com/store/apps/details?id=jp.bonsai.ghostsearchcamera" target="_blank" rel="noopener noreferrer">
-            Google Playで開く →
-          </a>
+        <div class="tester-flow">
+          <div class="tester-buttons">
+            <a class="btn-tester-sub" href="https://groups.google.com/g/bonsaiproject2026/" target="_blank" rel="noopener noreferrer">
+              ① 先行プレイに登録（初回のみ / Googleグループへ登録）
+            </a>
+            <a class="store-btn" href="https://play.google.com/apps/testing/jp.bonsai.ghostsearchcamera" target="_blank" rel="noopener noreferrer">
+              ② 登録後DL（テスト参加＆ダウンロード） →
+            </a>
+          </div>
+          <div class="tester-qr">
+            <img src="qr_gsc9.png" alt="Ghost Search Camera 登録後DL用QRコード" onerror="this.parentElement.style.display='none';">
+            <span class="tester-qr-label">② 登録後DL用QR</span>
+          </div>
         </div>
         <p class="tester-note">
-          ※Googleアカウントでログインして参加する簡単な仕組みです（無料・いつでも退会できます）。
+          ※Googleアカウントでログインして参加する無料・いつでも退会できる仕組みです。
         </p>
       </div>
     </section>
@@ -525,7 +564,7 @@
           <!-- ▼ 新しい情報を追加する際は、この <li>〜</li> をコピーして一番上に貼り付けてください ▼ -->
           <li>
             <span class="news-date">2026/10</span>
-            姉妹アプリ「ハロウィンくじ (Halloween lucky draw)」公開
+            姉妹アプリ「ハロウィン ラッキー ドロー (Halloween lucky draw)」公開
             <a class="inline-link" href="https://mizotan.github.io/halloweenluckydraw/">HP →</a>
             <!-- アプリストア公開時は下のリンクの href を書き換えてコメント解除 -->
             <!-- <a class="inline-link" href="https://play.google.com/store/apps/details?id=パッケージ名">App →</a> -->
@@ -659,6 +698,11 @@
             🌐 Privacy Policy (多言語プライバシーポリシー一覧) →
           </a>
         </li>
+        <li>
+          <a class="link-btn" href="https://mizotan.github.io/terms/">
+            🌐 Terms of Service (多言語利用規約一覧) →
+          </a>
+        </li>
       </ul>
 
       <div class="studio-block">
@@ -677,45 +721,6 @@
         </div>
       </div>
     </section>
-
-    <!-- 多言語サブページリンク用スペース（囲みなし・随時追加可能） -->
-    <nav class="lang-space" aria-label="Language Information Pages">
-      <div class="lang-space-label">LANGUAGE PAGES / 多言語インフォメーション:</div>
-      <div class="lang-links">
-        <!-- ★1Pサブページを作成した言語から順次リンクを有効化・追加してください -->
-        <a href="./ja/ja_information.html" hreflang="ja">[JA 日本語]</a>
-        <a href="./en/en_information.html" hreflang="en">[EN English]</a>
-
-        <!-- ▼ 今後追加する20言語以上のサブページ用テンプレート（必要なものをコメント解除して使用） ▼ -->
-        <!--
-        <a href="./b+es+419/b+es+419_information.html" hreflang="es-419">[ES-419]</a>
-        <a href="./da/da_information.html" hreflang="da">[DA]</a>
-        <a href="./de/de_information.html" hreflang="de">[DE]</a>
-        <a href="./es/es_information.html" hreflang="es">[ES]</a>
-        <a href="./fi/fi_information.html" hreflang="fi">[FI]</a>
-        <a href="./fr/fr_information.html" hreflang="fr">[FR]</a>
-        <a href="./hi/hi_information.html" hreflang="hi">[HI]</a>
-        <a href="./id/id_information.html" hreflang="id">[ID]</a>
-        <a href="./it/it_information.html" hreflang="it">[IT]</a>
-        <a href="./kk/kk_information.html" hreflang="kk">[KK]</a>
-        <a href="./mn/mn_information.html" hreflang="mn">[MN]</a>
-        <a href="./ms/ms_information.html" hreflang="ms">[MS]</a>
-        <a href="./nl/nl_information.html" hreflang="nl">[NL]</a>
-        <a href="./no/no_information.html" hreflang="no">[NO]</a>
-        <a href="./pl/pl_information.html" hreflang="pl">[PL]</a>
-        <a href="./pt/pt_information.html" hreflang="pt">[PT]</a>
-        <a href="./pt-rBR/pt-rBR_information.html" hreflang="pt-BR">[PT-BR]</a>
-        <a href="./ro/ro_information.html" hreflang="ro">[RO]</a>
-        <a href="./ru/ru_information.html" hreflang="ru">[RU]</a>
-        <a href="./sv/sv_information.html" hreflang="sv">[SV]</a>
-        <a href="./th/th_information.html" hreflang="th">[TH]</a>
-        <a href="./tl/tl_information.html" hreflang="tl">[TL]</a>
-        <a href="./tr/tr_information.html" hreflang="tr">[TR]</a>
-        <a href="./uk/uk_information.html" hreflang="uk">[UK]</a>
-        <a href="./vi/vi_information.html" hreflang="vi">[VI]</a>
-        -->
-      </div>
-    </nav>
 
     <!-- コピーライトフッター -->
     <footer>
