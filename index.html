@@ -208,10 +208,15 @@
     }
     .tester-flow {
       display: flex;
-      align-items: center;
-      justify-content: space-between;
+      flex-direction: column;
       gap: 16px;
       margin-top: 14px;
+    }
+    .tester-qr-pair {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 18px;
     }
     .tester-buttons {
       display: flex;
@@ -544,9 +549,15 @@
               ② 登録後DL（テスト参加＆ダウンロード） →
             </a>
           </div>
-          <div class="tester-qr">
-            <img src="qr_gsc9.png" alt="Ghost Search Camera 登録後DL用QRコード" onerror="this.parentElement.style.display='none';">
-            <span class="tester-qr-label">② 登録後DL用QR</span>
+          <div class="tester-qr-pair">
+            <div class="tester-qr">
+              <img src="qr_bonsaiproject2026.png" alt="先行プレイ登録（Googleグループ）スマホ用QRコード" onerror="this.parentElement.style.display='none';">
+              <span class="tester-qr-label">① 先行プレイ登録QR（初回のみ）</span>
+            </div>
+            <div class="tester-qr">
+              <img src="qr_gsc9.png" alt="Ghost Search Camera 登録後DL用QRコード" onerror="this.parentElement.style.display='none';">
+              <span class="tester-qr-label">② 登録後DL用QR（Ghost Search Camera）</span>
+            </div>
           </div>
         </div>
         <p class="tester-note">
